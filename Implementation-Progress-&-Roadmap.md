@@ -27,3 +27,10 @@
 * **C-Lab 1:** 1 PC *(Computing Lab 1)*
 * **C-Lab 2:** 3 PCs *(Projector PC, Lab machine, Faculty PC)*
 * **Total Tracked:** **286 Physical Desktop Units**
+
+### 🏢 Official University Suppliers Directory (65 Registered Vendors)
+
+The `suppliers` table is populated with 65 registered university vendors imported from the official InfoCell vendor registry:
+* **Hardware & Workstations:** Pursuit Technologies, Pursuit IT Solutions, RT Computers, Arpita Office Automation, Microcon Computers
+* **Network Infrastructure:** Automation Technologies (Mangalore), Net-Soft Systems, BSNL, Tajus Network
+* **Software & Solutions:** DeepRoot Linux, Wipro Infotech, IBM Bangalore, Quick Heal, Satcom Infotech
