@@ -34,3 +34,21 @@ The `suppliers` table is populated with 65 registered university vendors importe
 * **Hardware & Workstations:** Pursuit Technologies, Pursuit IT Solutions, RT Computers, Arpita Office Automation, Microcon Computers
 * **Network Infrastructure:** Automation Technologies (Mangalore), Net-Soft Systems, BSNL, Tajus Network
 * **Software & Solutions:** DeepRoot Linux, Wipro Infotech, IBM Bangalore, Quick Heal, Satcom Infotech
+
+## Institutional Purchase Requisition & Multi-Tier Approval Workflow
+
+### 1. Overview
+Digitalization of the university equipment requisition process for KLE Technological University, modeled on the physical institutional "APPROVAL REQUEST LETTER" format.
+
+### 2. Authority Hierarchy & Threshold Tiers
+Initiated strictly by Department Heads (HOD) and scrutinized by the InfoCell Coordinator before administrative clearance:
+- **Tier 1 (Up to ₹50,000)**: HOD → InfoCell Coordinator → Registrar
+- **Tier 2 (₹50,001 to ₹2,00,000)**: HOD → InfoCell Coordinator → Registrar → Vice Chancellor (VC)
+- **Tier 3 (Above ₹2,00,000)**: HOD → InfoCell Coordinator → Registrar → VC → Pro Chancellor (PC)
+
+### 3. Rejection Circuit Breaker
+If any authority rejects a requisition:
+1. The sequential routing halts immediately.
+2. The overall request status transitions to `REJECTED`.
+3. Mandatory scrutiny grounds/remarks are recorded.
+4. The HOD Dashboard is notified with an alert banner detailing the decision.
